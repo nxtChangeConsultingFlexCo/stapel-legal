@@ -161,7 +161,7 @@ iPhone-Einstellungen › Datenschutz & Sicherheit › Analyse & Verbesserungen.
 
 - kein Benutzerkonto, keine Registrierung,
 - keine Übertragung an eigene Server, es gibt keine,
-- keine Analyse-, Werbe- oder Tracking-Dienste,
+- keine Analyse-, Werbe- oder Tracking-Dienste in der App (die Website misst nur mit deiner Einwilligung, siehe „Diese Website“),
 - keine Weitergabe von Daten an Dritte, außer an Microsoft, wenn du OneDrive selbst verbindest,
 - kein Zugriff auf Standort, Mikrofon oder Kontakte,
 - Kamera und Fotos nur, wenn du einen Beleg erfasst,
@@ -172,7 +172,22 @@ iPhone-Einstellungen › Datenschutz & Sicherheit › Analyse & Verbesserungen.
 
 Diese Erklärung und die übrigen Texte zu Stapel liegen bei GitHub Pages, einem Dienst der GitHub, Inc.
 (USA). Beim Aufruf verarbeitet GitHub technisch nötige Daten wie deine IP-Adresse, um die Seite
-auszuliefern. Wir selbst setzen hier keine Cookies, keine Analyse und keine Skripte von Dritten ein.
+auszuliefern. Wir selbst setzen hier keine Cookies und keine Skripte von Dritten ein, solange du nicht zustimmst.
+
+<!-- ENTWURF STA-239, nicht veröffentlichen: Karl legt den Text vor dem Live-Gang vor; anwaltlich prüfen. Gilt erst, wenn PostHog-Projekt und Key existieren. -->
+
+### Optionale Reichweitenmessung (PostHog, nur mit deiner Einwilligung)
+
+Auf dieser Website (nicht in der App) können wir mit PostHog anonym messen, welche Seiten genutzt werden. Beim
+ersten Besuch fragt ein Hinweis, ob du zustimmst. Ohne dein Ja lädt die Seite kein Skript von PostHog und
+sendet nichts dorthin. „Ablehnen“ hat keine Nachteile; deine Wahl merkt sich dein Browser lokal.
+
+- Anbieter: PostHog Inc. (USA); wir nutzen die EU-Cloud, die Daten werden in der EU (Frankfurt) verarbeitet.
+- Was gemessen wird: aufgerufene Seite (Pfad), Sprache, Klicks auf Download-, Support- und Sprachlinks.
+  Nicht gemessen werden Inhalte, Namen, Eingaben, Belege oder Gesundheitsdaten; Stapel ist hier gar nicht beteiligt.
+- Keine Cookies, keine Sitzungsaufzeichnung, kein Autocapture, keine Personenprofile, IP-Adresse wird nicht gespeichert.
+- Rechtsgrundlage: deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 165 Abs. 3 TKG 2021). Du kannst sie jederzeit
+  widerrufen: Link „Analyse-Einstellung ändern“ am Seitenende bzw. Browserdaten dieser Seite löschen.
 Für die Verarbeitung durch GitHub gilt dessen Datenschutzerklärung:
 https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement
 

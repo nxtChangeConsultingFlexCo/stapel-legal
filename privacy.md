@@ -157,7 +157,7 @@ Analytics & Improvements.
 
 - no user account, no registration,
 - no transfer to our own servers, there are none,
-- no analytics, advertising or tracking services,
+- no analytics, advertising or tracking services in the app (the website measures only with your consent, see "This website"),
 - no sharing of data with third parties, except with Microsoft if you connect OneDrive yourself,
 - no access to location, microphone or contacts,
 - camera and photos only when you add a receipt,
@@ -168,7 +168,23 @@ Analytics & Improvements.
 
 This policy and the other texts about Stapel are hosted on GitHub Pages, a service of GitHub, Inc.
 (USA). When you open a page, GitHub processes technically necessary data such as your IP address in
-order to deliver it. We ourselves use no cookies, no analytics and no third-party scripts here.
+order to deliver it. We ourselves use no cookies and no third-party scripts here unless you consent.
+
+<!-- DRAFT STA-239, do not publish: to be shown to Karl before go-live; legal review. Applies only once the PostHog project and key exist. -->
+
+### Optional audience measurement (PostHog, only with your consent)
+
+On this website (not in the app) we may use PostHog to measure anonymously which pages are used. A notice asks on
+your first visit. Without your yes the page loads no PostHog script and sends nothing. Declining has no
+disadvantages; your browser remembers the choice locally.
+
+- Provider: PostHog Inc. (USA); we use the EU cloud, data is processed in the EU (Frankfurt).
+- What is measured: page viewed (path), language, clicks on download, support and language links. Never content,
+  names, input, receipts or health data; the Stapel app is not involved.
+- No cookies, no session recording, no autocapture, no person profiles, IP address not stored.
+- Legal basis: your consent (Art. 6(1)(a) GDPR, § 165(3) Austrian TKG 2021). Withdraw any time via the link
+  "Change analytics setting" at the page end or by clearing this site's browser data.
+
 GitHub’s privacy statement applies to GitHub’s processing:
 https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement
 
