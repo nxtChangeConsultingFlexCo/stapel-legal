@@ -2,7 +2,7 @@ title: Stapel
 description: Rechtstexte zur iPhone-App Stapel
 lang: de
 theme: jekyll-theme-primer
-exclude: [tools, README.md, docs]
+exclude: [tools, README.md, docs, tests]
 
 # PostHog (STA-239): Key bleibt leer im Repo; wird in der Build-Konfiguration gesetzt, sobald das EU-Projekt existiert.
 posthog_key: ""
